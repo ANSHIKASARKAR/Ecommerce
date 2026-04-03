@@ -1,0 +1,77 @@
+ecom-backend
+│
+├── .mvn
+│   └── wrapper
+│       └── maven-wrapper.properties
+│
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   └── com
+│   │   │       └── anshi
+│   │   │           └── ecom
+│   │   │               ├── controller
+│   │   │               │   └── Productcontroller.java
+│   │   │               ├── model
+│   │   │               │   └── Product.java
+│   │   │               ├── repository
+│   │   │               │   └── ProductRepo.java
+│   │   │               ├── service
+│   │   │               │   └── ProductService.java
+│   │   │               └── EcomApplication.java
+│   │   │
+│   │   └── resources
+│   │       ├── static
+│   │       ├── templates
+│   │       ├── application.properties
+│   │       └── data.sql
+│   │
+│   └── test
+│
+├── target
+├── .gitattributes
+├── .gitignore
+├── HELP.md
+└── mvnw
+
+
+ecom-frontend
+│
+├── node_modules
+│
+├── public
+│   ├── favicon.svg
+│   └── icons.svg
+│
+├── src
+│   ├── assets
+│   │   ├── hero.png
+│   │   ├── react.svg
+│   │   ├── unplugged.png
+│   │   └── vite.svg
+│   │
+│   ├── components
+│   │   ├── AddProduct.jsx
+│   │   ├── Cart.jsx
+│   │   ├── CheckoutPopup.jsx
+│   │   ├── Home.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── Product.jsx
+│   │   └── UpdateProduct.jsx
+│   │
+│   ├── Context
+│   │   └── Context.jsx
+│   │
+│   ├── App.css
+│   ├── App.jsx
+│   ├── axios.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── README.md
+└── vite.config.js
